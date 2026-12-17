@@ -28,7 +28,7 @@ psql -d ecommerce_project -f advanced_sql_p2.sql
 - `advanced_sql_p2.sql`: joins, totals, subqueries and reports on the data.
 - `er_diagram.png`: entity-relationship diagram showing all tables and how they connect.
 
-## Example queries
+## Example queries and results
 
 **Monthly sales** (from `advanced_sql_p2.sql`): total orders and sales per month, ignoring cancelled orders.
 
@@ -40,6 +40,8 @@ GROUP BY month
 ORDER BY month;
 ```
 
+![Monthly sales result](Query_results/monthly_sales.png)
+
 **Low stock** (from `advanced_sql_p2.sql`): products at or below their reorder level.
 
 ```sql
@@ -48,3 +50,6 @@ FROM inventory v
 JOIN products p ON p.product_id = v.product_id
 WHERE v.quantity_on_hand <= v.reorder_level;
 ```
+
+![Low stock result](Query_results/low_stock.png)
+
