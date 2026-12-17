@@ -1,14 +1,10 @@
 # B103A Databases SQL Project: E-commerce Database
 
 ## Purpose
-This project is a PostgreSQL database for an online shop. It keeps track of customers and
-their addresses, products and categories, warehouse stock, orders, payments, shipments and
-product reviews. The SQL files create the database, fill it with sample data, and answer
-business questions such as "what were the monthly sales?" and "which products are low on stock?".
+A PostgreSQL database for an online shop. It stores customers, products, stock, orders, payments, shipments and reviews, and includes SQL to add data and report on sales and stock.
 
 ## Requirements
 - PostgreSQL (any recent version)
-- A tool to run SQL files, such as `psql` or pgAdmin
 
 ## How to run
 Use a **fresh, empty database** each time. Run the files in this order:
