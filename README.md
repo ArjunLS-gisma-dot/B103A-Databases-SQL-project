@@ -53,3 +53,14 @@ WHERE v.quantity_on_hand <= v.reorder_level;
 
 ![Low stock result](Query_results/low_stock.png)
 
+## References and acknowledgements
+
+- PostgreSQL Global Development Group (n.d.) *PostgreSQL Documentation: CREATE TABLE*. Available at: https://www.postgresql.org/docs/current/sql-createtable.html.
+- PostgreSQL Global Development Group (n.d.) *PostgreSQL Documentation: Constraints*. Available at: https://www.postgresql.org/docs/current/ddl-constraints.html.
+- PostgreSQL Global Development Group (n.d.) *PostgreSQL Documentation: Date/Time Functions and Operators*. Available at: https://www.postgresql.org/docs/current/functions-datetime.html.
+- PostgreSQL Global Development Group (n.d.) *PostgreSQL Documentation: Aggregate Functions*. Available at: https://www.postgresql.org/docs/current/functions-aggregate.html.
+- PostgreSQL Global Development Group (n.d.) *PostgreSQL Documentation: Transactions*. Available at: https://www.postgresql.org/docs/current/tutorial-transactions.html.
+- PostgreSQL Global Development Group (n.d.) *PostgreSQL Documentation: Views*. Available at: https://www.postgresql.org/docs/current/tutorial-views.html.
+- Codd, E.F. (1970) 'A relational model of data for large shared data banks', *Communications of the ACM*, 13(6), pp. 377-387.
+
+The database design, SQL code and sample data are my own work. The sources above were used for reference only.
